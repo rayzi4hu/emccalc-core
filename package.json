@@ -1,0 +1,35 @@
+{
+  "name": "emccalc-core",
+  "version": "1.0.0",
+  "description": "The core mathematical calculations library for Electromagnetic Compatibility (EMC) and Radio Frequency (RF) unit conversions.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": [
+    "emc",
+    "rf",
+    "microwave",
+    "vswr",
+    "antenna-factor",
+    "decibel",
+    "dbm",
+    "dbuv",
+    "wavelength"
+  ],
+  "author": "Mao Xiansheng",
+  "license": "MIT",
+  "homepage": "https://emccalc.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rayzi4hu/emccalc-core.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rayzi4hu/emccalc-core/issues"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
